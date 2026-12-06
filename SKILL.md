@@ -1,5 +1,8 @@
 # Food photo nutrition
 
+Repository: https://github.com/pdrakeweb/food-photo-nutrition-skill
+
+
 ## When to use this skill
 
 - This skill is the default for ALL nutrition recording — any time food is recorded, whatever the input: a food photo, a text-only food report, or a nutrition-label photo. Do not record nutrition without it. Do not answer a food report with a bare estimate when this skill applies.
@@ -59,7 +62,7 @@ Effort order, every meal: (a) quick report to Pete first — his standing rule i
 - Variance % convention: (final − estimate) / estimate × 100. State it in the log header.
 - Running statistics: recompute when a record is added — count, mean variance % and range, split by item category and by source type. With n=1 there is no correction; the log is observation only.
 - Correction rule: a bias adjustment may be applied only when, for one item category, n ≥ 5 records, at least 4 of 5 point the same direction, and |mean bias| > 5%. Then the adjustment is a stated, dated entry in the log (category, size, basis, records used) — never silent, never from one meal. Re-examine after 5 more records in that category, or sooner if a new record is >20% off or the category mean flips sign.
-- Current state: 6 meal records (#1–#5, #7) + 1 scale-reference record (#6). Meal-level mean variance +10.1% (n=6). No correction in effect — no category has n ≥ 5 (max n=2).
+- Current state: 8 meal records (#1–#5, #7, #8, #9) + 1 scale-reference record (#6). Meal-level mean variance +14.0% (n=8). No correction in effect — no category has n ≥ 5 (max n=3).
 
 ## Precision tags
 
@@ -100,6 +103,7 @@ The tag appears in the meal report to Pete and in calibration log entries. It la
 
 No MyFitnessPal API or connector exists for writing diary entries. Logging is through the browser, at myfitnesspal.com/food/diary, with the saved login (account pdrake2300). Grounded in the Nov 16–18 logging in this workspace:
 
+- NEVER use the cloud browser for MyFitnessPal — Cloudflare hard-blocks it (0% success, verified again Dec 6, 2026). Always use a device browser: Pete's phone in-app browser, or his Chrome on Windows PC. (Pete, Dec 6, 2026)
 - Open the diary for the correct date and add food under the correct meal (Breakfast / Lunch / Dinner / Snacks). Do not touch other meals.
 - Search the database for each item. Check Recent / My Foods first for custom and saved foods (e.g. "Homemade - Pete's Mocha").
 - Verify the database entry's calories before adding. If no exact entry exists, use the closest matching entry with the same calorie density. Example (Nov 18 breakfast): no 1/3-cup / 135-cal granola entry, so the 0.67-cup / 270-cal entry was used at 0.25 cup — same 405 cal/cup density.
@@ -114,6 +118,7 @@ Run after logging, before any completion report. This step exists because of the
 
 - After logging, read back the diary for the correct date and meal and verify EVERY confirmed entry is present with matching food, quantity, and calories.
 - If any entry is missing or wrong, retry it: delete the wrong entry and re-add the correct one (per "Logging to MyFitnessPal"), then re-verify. Retry limit: 2 retries per entry, then stop and report.
+- Custom-food definition edits NEVER propagate to already-logged diary entries: MyFitnessPal snapshots a food's nutrition at logging time, so editing a custom food in My Foods leaves the diary entry at the old value (verified Dec 5, 2026 — the Julia's eggs-dish definition edit 300 -> 250 did not move the diary entry after 11+ minutes and multiple reloads). A correction to a logged custom food requires delete-and-re-add from My Foods at the corrected definition, then re-verify. Edit the definition too, so future servings log correctly — but never assume the edit alone fixed the diary.
 - Never report logging as complete until the readback confirms every entry. If verification fails after retries, report the partial state honestly to Pete: which entries are in, which are missing or wrong — never describe a partial log as done, and never assume progress.
 - This applies to the browser logging flow and any future logging route.
 
