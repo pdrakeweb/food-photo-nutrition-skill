@@ -3,3 +3,4 @@ title: Food photo nutrition
 description: Record nutrition by default — food photo, text-only report, or nutrition label — with an automatic estimate checked by a three-approach council and a judge when needed, then log it to MyFitnessPal, verify the log, and validate the logged values after.
 category: Health and fitness
 include_in_prompt: true
+repository: https://github.com/pdrakeweb/food-photo-nutrition-skill
