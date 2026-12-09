@@ -201,6 +201,7 @@ Foods Pete has logged with verified values. Check this file before estimating a 
 
 - Homemade chocolate peanut butter graham cracker bar, 2-in × 2-in square: ~230 cal per bar at ~1/2-in thickness (provisional; macros NOT established — log with blank macros). Levers: ~173 cal at 3/8 in, ~345 cal at 3/4 in. Density ~5.2 kcal/g.
 - Source: Dec 7, 2026 evening snack, re-rule council (Record #72 / Case #67 correction). Tag: `estimated`.
+- Homemade chocolate peanut butter graham cracker bar, photo squares (~1.7 × 1.65 in, ~0.40 in thick, ~25–27 g): ~130 cal per square (range ~100–170) at 5.0 kcal/g (no-butter build-up; Pete stated no butter). Provisional; macros NOT established. Levers: weighed 33 g+ → ~165+; under 22 g → under ~110; a 2×2×1/2-in bar → ~220–230. Source: Dec 8 council (Record #75 / Case #70) — measured against the 10.5-in Filigree plate; row of three ~5.1 in. Tag: `estimated`.
 
 ## Dec 8 breakfast — label updates
 

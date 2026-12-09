@@ -23,11 +23,13 @@ Effort order, every meal: (a) quick report to Pete first — his standing rule i
 
 - Check `references/saved-foods.md` first. If an item on the plate matches a saved food by item, brand, and preparation, use the saved values with the tag the entry carries (`tracked`, or `third-party` where the entry carries that tag — never relabel a third-party value as tracked). If it does not match, estimate fresh and, once the value is verified in MyFitnessPal, add or update the saved entry.
 
+- Skip the council for previously-ruled high-confidence items (Pete, Dec 9, 2026): when every item in the meal has already been debated by a council and the values rest on published nutrition information previously looked up and confirmed (label, USDA FDC, or restaurant-published), skip the council and log the known details directly at the settled values. A narrow residual band (a few calories — e.g. a contested label that moves the item by under 10 cal) does not disqualify. The council is still required when any item is new, its portion is photo-estimated rather than stated, its identity is contested, its ruling was low-confidence, or an open lever would move the meal materially. Record the variance log as usual and note that no council was run under this rule; post-logging validation still applies when a trigger fires.
+
 - Run the automatic approach next. Give your normal in-model estimate of each item on the plate, with calories and macros (protein, carbs, fat, sugar) where you can determine them, using the tableware as scale. For a text-only report, estimate from Pete's stated quantities instead of the photo. Report the quick estimate to Pete first.
 
 - Treat the automatic estimate as the input to the council, not the final answer. The council checks and revises it.
 
-- Run the council next with the custom panel in `references/seats.md`, 2 rounds, research on. Give the council the automatic estimate, the photos, the tableware reference, and any facts Pete stated.
+- Run the council next with the custom panel in `references/seats.md`, 2 rounds, research on — unless the skip rule above applies (every item previously ruled with high confidence on published, confirmed nutrition info). Give the council the automatic estimate, the photos, the tableware reference, and any facts Pete stated.
 
 - Send the council findings to a Judge only when the council confidence is low, the approaches disagree materially, or Pete asks. Give the Judge the brief and every round of the debate and nothing else from the session. The Judge rules with the proper values.
 
